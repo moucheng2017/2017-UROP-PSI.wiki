@@ -20,5 +20,6 @@ The lowest error angles happened at 35mm although the values were close to those
 **Conclusion:**
 
 This study seems to confirm a decrease in error angles with the increase of depths, no improvements on flatness. Better ergonomics (appropriate inclinations) improves accuracy. The strength of PSI affects the accuracy, potentially the expertise of surgeons as well. This preliminary study would help to build the power study.
-  
+
+<img src="\\C:\Users\moucheng\Desktop\studying\PSI_data\results_PSI.jpg">
 
