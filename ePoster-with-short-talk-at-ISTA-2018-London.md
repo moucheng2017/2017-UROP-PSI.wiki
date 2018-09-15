@@ -23,3 +23,5 @@ This study seems to confirm a decrease in error angles with the increase of dept
 
 [[https://github.com/moucheng2017/2017-UROP-PSI/blob/master/results_PSI.jpg|alt=octocat]]
 
+[[https://github.com/moucheng2017/2017-UROP-PSI/blob/master/Cutting_visulisation.jpg|alt=octocat]]
+
