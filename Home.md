@@ -1,4 +1,4 @@
-2017 Summer UROP project: Cutting accuracy of PSI in orthaopedic surgery
+**2017 Summer UROP project: Cutting accuracy of PSI in orthaopedic surgery**
 
 Location: MSK lab in Charing Cross Hospital, Imperial College London, UK.
 
