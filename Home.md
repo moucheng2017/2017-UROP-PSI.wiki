@@ -1,6 +1,6 @@
 **2017 Summer UROP project: Cutting accuracy of PSI in orthaopedic surgery**
 
-Location: MSK lab in Charing Cross Hospital, Imperial College London, UK.
+Location: MSK lab, Charing Cross Hospital, Imperial College London, UK.
 
 Supervisors: Dr Martin Jaere, Dr Edouard Auvinet
 
